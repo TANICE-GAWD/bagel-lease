@@ -1,0 +1,93 @@
+{
+  "decision_id": "dec_1842",
+  "seed": {
+    "id": "dec_1842@v3",
+    "inn": [
+      {
+        "id": "okta-entra",
+        "title": "Okta and Entra ID",
+        "arr": 1600000,
+        "account": "Brightline",
+        "evidence": "call_2201"
+      }
+    ],
+    "out": [
+      {
+        "id": "scim",
+        "title": "SCIM provisioning",
+        "arr": 540000,
+        "account": "Northstar",
+        "evidence": "call_2288"
+      },
+      {
+        "id": "sso-every-admin",
+        "title": "SSO for every admin",
+        "arr": 260000,
+        "account": "Kepler",
+        "evidence": "ticket_918"
+      }
+    ]
+  },
+  "events": [
+    {"type": "claim", "repo": "acme/app"},
+    {"type": "attach_pr", "repo": "acme/app", "pr": 441, "write": "mcp_agent_a.json"},
+    {
+      "type": "snapshot",
+      "inn": [
+        {
+          "id": "okta-entra",
+          "title": "Okta and Entra ID",
+          "arr": 1680000,
+          "account": "Brightline",
+          "evidence": "call_2310"
+        }
+      ],
+      "out": [
+        {
+          "id": "scim",
+          "title": "SCIM provisioning",
+          "arr": 540000,
+          "account": "Northstar",
+          "evidence": "call_2288"
+        },
+        {
+          "id": "sso-every-admin",
+          "title": "SSO for every admin",
+          "arr": 260000,
+          "account": "Kepler",
+          "evidence": "ticket_918"
+        }
+      ]
+    },
+    {
+      "type": "snapshot",
+      "write_comment": "pr_comment.md",
+      "inn": [
+        {
+          "id": "okta-entra",
+          "title": "Okta and Entra ID",
+          "arr": 1680000,
+          "account": "Brightline",
+          "evidence": "call_2310"
+        },
+        {
+          "id": "scim",
+          "title": "SCIM provisioning",
+          "arr": 540000,
+          "account": "Northstar",
+          "evidence": "call_2402"
+        }
+      ],
+      "out": [
+        {
+          "id": "sso-every-admin",
+          "title": "SSO for every admin",
+          "arr": 260000,
+          "account": "Kepler",
+          "evidence": "ticket_918"
+        }
+      ]
+    },
+    {"type": "claim", "repo": "acme/mobile", "write": "mcp_agent_b.json"}
+  ]
+}
